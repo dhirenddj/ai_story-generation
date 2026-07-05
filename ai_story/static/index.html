@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Story Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ AI Story Generator</h1>
+            <p class="subtitle">Create engaging stories with the power of AI</p>
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <form id="storyForm">
+                    <div class="form-group">
+                        <label for="category">Story Category *</label>
+                        <select id="category" name="category" required>
+                            <option value="">Select a category...</option>
+                            <option value="Fantasy">Fantasy</option>
+                            <option value="Science Fiction">Science Fiction</option>
+                            <option value="Horror">Horror</option>
+                            <option value="Romance">Romance</option>
+                            <option value="Mystery / Thriller">Mystery / Thriller</option>
+                            <option value="Adventure">Adventure</option>
+                            <option value="Superhero">Superhero</option>
+                            <option value="Slice of Life">Slice of Life</option>
+                            <option value="Historical">Historical</option>
+                            <option value="Custom">Custom</option>
+                        </select>
+                        <input type="text" id="customCategory" name="customCategory" placeholder="Enter custom category..." style="display: none; margin-top: 10px;">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="characters">Characters</label>
+                        <textarea id="characters" name="characters" rows="2" placeholder="e.g., A brave knight, a wise wizard, a cunning thief"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="setting">Setting</label>
+                        <textarea id="setting" name="setting" rows="2" placeholder="e.g., A medieval kingdom, a futuristic space station, a haunted mansion"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="themes">Themes</label>
+                        <textarea id="themes" name="themes" rows="2" placeholder="e.g., Redemption, sacrifice, the power of friendship"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="powers">Powers or Abilities (if applicable)</label>
+                        <textarea id="powers" name="powers" rows="2" placeholder="e.g., Telekinesis, time manipulation, super strength"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tone">Tone</label>
+                        <select id="tone" name="tone">
+                            <option value="">Select tone...</option>
+                            <option value="dark">Dark</option>
+                            <option value="hopeful">Hopeful</option>
+                            <option value="comedic">Comedic</option>
+                            <option value="tragic">Tragic</option>
+                            <option value="mysterious">Mysterious</option>
+                            <option value="epic">Epic</option>
+                            <option value="lighthearted">Lighthearted</option>
+                            <option value="suspenseful">Suspenseful</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="plot_points">Specific Plot Points or Twists</label>
+                        <textarea id="plot_points" name="plot_points" rows="3" placeholder="e.g., A betrayal in the middle, a hidden identity revealed, an unexpected alliance"></textarea>
+                    </div>
+
+                    <button type="submit" class="generate-btn" id="generateBtn">
+                        <span class="btn-text">Generate Story</span>
+                        <span class="btn-loader" style="display: none;">⏳ Generating...</span>
+                    </button>
+                </form>
+            </div>
+
+            <div class="output-section" id="outputSection" style="display: none;">
+                <div class="story-container">
+                    <h2 id="storyTitle"></h2>
+                    <div id="storyContent" class="story-content"></div>
+                    <div id="storyEnding" class="story-ending"></div>
+                    <button class="new-story-btn" onclick="resetForm()">Generate New Story</button>
+                </div>
+            </div>
+
+            <div class="error-message" id="errorMessage" style="display: none;"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
